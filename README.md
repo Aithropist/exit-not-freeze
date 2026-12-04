@@ -8,7 +8,9 @@ This is an open idea for public review, not a company, a token sale or a launch.
 
 ## Documents
 
-- `Exit Not Freeze - Sicoin.pdf`: the paper (7 pages) followed by the technical annex (17 pages)
+- `Exit Not Freeze - Sicoin v0.4.pdf`: current version (related work added: QRAMP, Hourglass, BitMEX canary, BPQ)
+- `Exit Not Freeze - Sicoin.pdf`: first version, v0.3, 4 December 2026
+- `.ots` files: OpenTimestamps proofs for each version
 
 ## Author and date
 
