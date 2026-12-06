@@ -8,9 +8,11 @@ This is an open idea for public review, not a company, a token sale or a launch.
 
 ## Documents
 
-- `Exit Not Freeze - Sicoin v0.4.pdf`: current version (related work added: QRAMP, Hourglass, BitMEX canary, BPQ)
-- `Exit Not Freeze - Sicoin.pdf`: first version, v0.3, 4 December 2026
-- `.ots` files: OpenTimestamps proofs for each version
+- `Exit Not Freeze - Sicoin v0.6.pdf`: current version (why not just fork Bitcoin, map of all options, who pays for the transition, demand and launch path, six-scenario simulations)
+- `sicoin_sim.py`: simulation code behind the figures
+- `Exit Not Freeze - Sicoin v0.4.pdf`: v0.4
+- `Exit Not Freeze - Sicoin.pdf`: v0.3, first published version
+- `*.ots`: OpenTimestamps proof for each file above
 
 ## Author and date
 
